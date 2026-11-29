@@ -1,0 +1,8 @@
+{
+  "autoCompactWindow": 200000,
+  "hooks": {
+    "PreToolUse": [
+      { "matcher": "Read", "hooks": [ { "type": "command", "command": "python3 \"$CLAUDE_PROJECT_DIR/.claude/hooks/big_read_guard.py\"" } ] }
+    ]
+  }
+}
